@@ -122,6 +122,58 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:pl-2645426@football-ics.rabbitwingz.github.io
+DTSTAMP:20261222T230832Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Kolkata:20270206T203000
+DTEND;TZID=Asia/Kolkata:20270206T223000
+SUMMARY:⚽ PL - Brighton & Hove Albion vs Hull City
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:Premier League - Matchweek 24\nKick-off: Sat 06 Feb 2027\, 8:30
+  PM IST
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-2645442@football-ics.rabbitwingz.github.io
+DTSTAMP:20261222T230832Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Kolkata:20270210T014500
+DTEND;TZID=Asia/Kolkata:20270210T034500
+SUMMARY:⚽ PL - Manchester United vs Brighton & Hove Albion
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:Premier League - Matchweek 25\nKick-off: Wed 10 Feb 2027\, 1:45
+  AM IST
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-2645448@football-ics.rabbitwingz.github.io
+DTSTAMP:20261222T230832Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Kolkata:20270223T013000
+DTEND;TZID=Asia/Kolkata:20270223T033000
+SUMMARY:⚽ PL - Brighton & Hove Albion vs Tottenham Hotspur
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:Premier League - Matchweek 26\nKick-off: Tue 23 Feb 2027\, 1:30
+  AM IST
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-2645461@football-ics.rabbitwingz.github.io
+DTSTAMP:20261222T230832Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Kolkata:20270227T203000
+DTEND;TZID=Asia/Kolkata:20270227T223000
+SUMMARY:⚽ PL - Ipswich Town vs Brighton & Hove Albion
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:Premier League - Matchweek 27\nKick-off: Sat 27 Feb 2027\, 8:30
+  PM IST
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:pl-2645565@football-ics.rabbitwingz.github.io
 DTSTAMP:20261125T104608Z
 SEQUENCE:1
